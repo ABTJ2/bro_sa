@@ -1,0 +1,259 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bro_SA — La Saga de La Rioja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== 1) IDENTIFICACIÓN ===== -->
+  <section id="screen-identificacion" class="screen">
+    <div class="ident-content">
+      <h1 class="titulo-grande">IDENTIFÍQUESE</h1>
+      <p class="subtitulo">Acceso restringido al archivo de Santi</p>
+      <img src="imagenes/f25942c3d33e9bffaadd6cadf124fbb9.jpg" alt="Foto de Santi" class="ident-img">
+      <div class="ident-botones">
+        <button class="btn btn-amarillo" onclick="soySanti()">Soy Santi</button>
+        <button class="btn btn-outline" onclick="soyGoku()">Soy Goku</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2) TRAP DE GOKU ===== -->
+  <section id="screen-goku" class="screen hidden">
+    <div class="goku-content">
+      <img src="imagenes/lsf13kxw3h401.png" alt="Goku" class="goku-img">
+      <h2 class="goku-texto">¿Por qué mientes? Yo soy Goku.</h2>
+      <button class="btn btn-amarillo" onclick="volverIdentificacion()">Perdón, no soy Goku</button>
+    </div>
+  </section>
+
+  <!-- ===== 3) VERIFICACIÓN ===== -->
+  <section id="screen-verificacion" class="screen hidden">
+    <div class="verif-content">
+      <img src="imagenes/looking-head-to-toe.gif" alt="Verificando" class="verif-gif">
+      <div id="verif-mensajes" class="verif-lista"></div>
+      <button id="btn-continuar-rap" class="btn btn-amarillo hidden" onclick="irARap()">Continuar</button>
+    </div>
+  </section>
+
+  <!-- ===== 4) RAP / KARAOKE ===== -->
+  <section id="screen-rap" class="screen hidden">
+    <div class="rap-content">
+      <h2 class="section-titulo">Archivo musical desbloqueado</h2>
+      <p class="section-subtitulo">Antes de continuar, el sistema debe reproducir una pieza histórica.</p>
+      <h3 class="rap-titulo">Rap oficial de Yisus</h3>
+      <button id="btn-iniciar-rap" class="btn btn-amarillo" onclick="iniciarRap()">Iniciar rap histórico</button>
+
+      <div id="rap-letra" class="rap-letra hidden">
+        <p id="linea1" class="rap-linea">Me llamo Yisus</p>
+        <p id="linea2" class="rap-linea">y vengo a improvisar</p>
+        <p id="linea3" class="rap-linea">Seré rápido</p>
+        <p id="linea4" class="rap-linea">porque me quieren crucificar</p>
+      </div>
+
+      <p id="rap-duracion" class="rap-duracion hidden">Duración: corta. Impacto: histórico.</p>
+      <button id="btn-entrar-saga" class="btn btn-amarillo hidden" onclick="entrarSaga()">Entrar a la saga de Santi</button>
+      <p id="rap-error-audio" class="rap-error hidden"></p>
+    </div>
+  </section>
+
+  <!-- ===== 5) PÁGINA PRINCIPAL / HERO ===== -->
+  <section id="screen-principal" class="screen hidden">
+    <div class="hero">
+      <div class="hero-content">
+        <h1 class="hero-titulo">Santi: La Saga de La Rioja</h1>
+        <p class="hero-subtitulo">22 años de amistad, Boca, karaoke, anime, Marvel y una traición geográfica.</p>
+        <div class="hero-botones">
+          <button class="btn btn-amarillo" onclick="scrollA('expediente')">Ver expediente</button>
+          
+          <a href="http://www.youtube.com/watch?v=KYZlT2iYRh8" target="_blank" class="btn btn-outline">Activar modo Chayanne</a>
+        </div>
+        <div class="hero-scroll">▼ Scroll para más ▼</div>
+      </div>
+    </div>
+
+    <!-- ===== 6) EXPEDIENTE ===== -->
+    <section id="expediente" class="seccion">
+      <h2 class="section-titulo">Expediente de Santi</h2>
+      <div class="ficha">
+        <div class="ficha-item"><span class="ficha-label">Nombre</span><span class="ficha-valor">Santi</span></div>
+        <div class="ficha-item"><span class="ficha-label">Edad</span><span class="ficha-valor">26 años</span></div>
+        <div class="ficha-item"><span class="ficha-label">Clase</span><span class="ficha-valor">Estudiante de Medicina</span></div>
+        <div class="ficha-item"><span class="ficha-label">Ubicación actual</span><span class="ficha-valor">La Rioja</span></div>
+        <div class="ficha-item"><span class="ficha-label">Club</span><span class="ficha-valor">Boca</span></div>
+        <div class="ficha-item"><span class="ficha-label">Habilidad especial</span><span class="ficha-valor">Karaoke sentimental</span></div>
+        <div class="ficha-item"><span class="ficha-label">Arco actual</span><span class="ficha-valor">Medicina: Saga Riojana</span></div>
+        <div class="ficha-item"><span class="ficha-label">Poder oculto</span><span class="ficha-valor">Hacerse extrañar sin pedir permiso</span></div>
+        <div class="ficha-item"><span class="ficha-label">Nivel de amistad</span><span class="ficha-valor">22 años desbloqueados</span></div>
+      </div>
+    </section>
+
+    <!-- ===== 7) CARGOS ===== -->
+    <section class="seccion">
+      <h2 class="section-titulo">Cargos contra Santi</h2>
+      <div class="cargos-grid">
+        <div class="cargo-card">Abandono geográfico en primer grado.</div>
+        <div class="cargo-card">Mudanza sin autorización del grupo.</div>
+        <div class="cargo-card">Exceso de talento en karaoke.</div>
+        <div class="cargo-card">Estudiar Medicina y hacerse el responsable.</div>
+        <div class="cargo-card">Hacerse extrañar descaradamente.</div>
+      </div>
+    </section>
+
+    <!-- ===== 8) PODERES ===== -->
+    <section class="seccion">
+      <h2 class="section-titulo">Poderes desbloqueados</h2>
+      <div class="poderes-grid">
+        <div class="poder-card">Modo Médico Riojano</div>
+        <div class="poder-card">Karaoke no Jutsu</div>
+        <div class="poder-card">Resistencia Saiyajin al estudio</div>
+        <div class="poder-card">Poder de desaparecer y seguir presente</div>
+        <div class="poder-card">Técnica final: "Me fui lejos, pero sigo siendo del team."</div>
+      </div>
+    </section>
+
+    <!-- ===== 9) BOTONES GRACIOSOS ===== -->
+    <section class="seccion">
+      <h2 class="section-titulo">Botones de emergencia</h2>
+      <div class="botones-grid">
+        <div>
+          <button class="btn btn-amarillo" onclick="medirAbandono()">Medir nivel de abandono</button>
+          <p id="resultado-abandono" class="resultado-texto"></p>
+        </div>
+        <div>
+          <button class="btn btn-amarillo" onclick="invocarSanti()">Invocar a Santi</button>
+          <p id="resultado-invocar" class="resultado-texto"></p>
+        </div>
+        <div>
+          <button class="btn btn-amarillo" onclick="modoBoca()">Modo Boca</button>
+          <p id="resultado-boca" class="resultado-texto"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 10) FIXTURE XENEIZE ===== -->
+    <section class="seccion">
+      <h2 class="section-titulo">Fixture Xeneize</h2>
+      <p class="section-subtitulo">Porque la amistad es importante, pero Boca también.</p>
+
+      <!-- EDITAR AQUÍ: reemplazar estos resultados de ejemplo por los resultados reales de Boca -->
+      <h3 class="tabla-titulo">Últimos resultados</h3>
+      <div class="tabla-wrapper">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Rival</th>
+              <th>Competencia</th>
+              <th>Condición</th>
+              <th>Resultado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>10/04</td><td>River</td><td>Torneo</td><td>Local</td><td>Boca 2 - 1 River</td></tr>
+            <tr><td>17/04</td><td>Racing</td><td>Torneo</td><td>Visitante</td><td>Racing 1 - 1 Boca</td></tr>
+            <tr><td>24/04</td><td>Estudiantes</td><td>Copa</td><td>Local</td><td>Boca 3 - 0 Estudiantes</td></tr>
+            <tr><td>30/04</td><td>Lanús</td><td>Torneo</td><td>Visitante</td><td>Lanús 0 - 1 Boca</td></tr>
+            <tr><td>05/05</td><td>San Lorenzo</td><td>Torneo</td><td>Local</td><td>Boca 1 - 1 San Lorenzo</td></tr>
+            <tr><td>12/05</td><td>Independiente</td><td>Copa</td><td>Visitante</td><td>Independiente 2 - 2 Boca</td></tr>
+            <tr><td>18/05</td><td>Vélez</td><td>Torneo</td><td>Local</td><td>Boca 2 - 0 Vélez</td></tr>
+            <tr><td>25/05</td><td>Tigre</td><td>Torneo</td><td>Visitante</td><td>Tigre 1 - 3 Boca</td></tr>
+            <tr><td>01/06</td><td>Huracán</td><td>Copa</td><td>Local</td><td>Boca 1 - 0 Huracán</td></tr>
+            <tr><td>08/06</td><td>Argentinos Juniors</td><td>Torneo</td><td>Visitante</td><td>Argentinos 1 - 1 Boca</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- FIN EDITAR Últimos resultados -->
+
+      <!-- EDITAR AQUÍ: reemplazar estos próximos partidos de ejemplo por los reales -->
+      <h3 class="tabla-titulo">Próximos partidos</h3>
+      <div class="tabla-wrapper">
+        <table class="tabla" id="tabla-proximos">
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Hora</th>
+              <th>Rival</th>
+              <th>Competencia</th>
+              <th>Condición</th>
+              <th>Tu pronóstico</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-fecha="15/06">
+              <td>15/06</td><td>21:00</td><td>San Lorenzo</td><td>Liga</td><td>Local</td>
+              <td><select class="pronostico-select" data-fecha="15/06"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+            <tr data-fecha="22/06">
+              <td>22/06</td><td>19:30</td><td>Independiente</td><td>Liga</td><td>Visitante</td>
+              <td><select class="pronostico-select" data-fecha="22/06"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+            <tr data-fecha="29/06">
+              <td>29/06</td><td>20:45</td><td>Lanús</td><td>Copa</td><td>Local</td>
+              <td><select class="pronostico-select" data-fecha="29/06"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+            <tr data-fecha="06/07">
+              <td>06/07</td><td>21:30</td><td>River</td><td>Liga</td><td>Visitante</td>
+              <td><select class="pronostico-select" data-fecha="06/07"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+            <tr data-fecha="13/07">
+              <td>13/07</td><td>19:00</td><td>Estudiantes</td><td>Copa</td><td>Visitante</td>
+              <td><select class="pronostico-select" data-fecha="13/07"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+            <tr data-fecha="20/07">
+              <td>20/07</td><td>20:15</td><td>Racing</td><td>Liga</td><td>Local</td>
+              <td><select class="pronostico-select" data-fecha="20/07"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+            <tr data-fecha="27/07">
+              <td>27/07</td><td>18:30</td><td>Vélez</td><td>Liga</td><td>Visitante</td>
+              <td><select class="pronostico-select" data-fecha="27/07"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+            <tr data-fecha="03/08">
+              <td>03/08</td><td>21:00</td><td>Tigre</td><td>Liga</td><td>Local</td>
+              <td><select class="pronostico-select" data-fecha="03/08"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+            <tr data-fecha="10/08">
+              <td>10/08</td><td>19:30</td><td>Huracán</td><td>Copa</td><td>Visitante</td>
+              <td><select class="pronostico-select" data-fecha="10/08"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+            <tr data-fecha="17/08">
+              <td>17/08</td><td>20:45</td><td>Argentinos Juniors</td><td>Liga</td><td>Local</td>
+              <td><select class="pronostico-select" data-fecha="17/08"><option value="">Elegir</option><option value="gana">Gana Boca</option><option value="empate">Empate con bronca</option><option value="pierde">Ni en pedo pierde Boca</option></select></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- FIN EDITAR Próximos partidos -->
+
+      <div class="analisis-wrapper">
+        <button class="btn btn-amarillo" onclick="verAnalisis()">Ver análisis final</button>
+        <div id="analisis-resultado" class="analisis-resultado hidden">
+          <p>Optimismo xeneize: 100%</p>
+          <p>Fe en Boca: infinita</p>
+          <p>Objetividad: suspendida</p>
+          <p>Nivel de delirio futbolero: aceptable</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 11) MENSAJE FINAL ===== -->
+    <section class="seccion seccion-final">
+      <h2 class="section-titulo">Fuera de la joda...</h2>
+      <div class="mensaje-final">
+        <p>Llevamos mas de 22 años de amistad pasamos tantas estapas de nuestra vida juntos, risas, llanos de felicidad o de tristeza pero siempre supimos que nos tenemos uno al otro y se que estas efozandote para ser cada dia mejor y ganar mucha MUCHAAAA plata asi que solo voy a decirte que te sigas esforzando que ya falta menos que ayer (esto fue lo unico que escribi yo xd) .</p>
+        <p class="mensaje-cierre">Se te quiere, Santi. Pero igual volvé.</p>
+      </div>
+    </section>
+
+    <!-- ===== 12) FOOTER ===== -->
+    <footer class="footer">
+      <p>Hecho por Yisus para Santi. Proyecto Bro_SA.</p>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
